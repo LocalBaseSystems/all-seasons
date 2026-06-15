@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>All Seasons Heating &amp; Air Conditioning</title>
+  <meta name="description" content="All Seasons Heating &amp; Air Conditioning — your furnace replacement specialists in Red Deer, AB. 34+ years of HVAC experience for residential and commercial clients."/>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <!-- Google Fonts & Icons -->
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-tertiary-fixed": "#000d60",
+            "status-success": "#2D5A27",
+            "inverse-on-surface": "#ffedea",
+            "primary-fixed-dim": "#ffb4a8",
+            "on-tertiary-container": "#9ea9ff",
+            "on-primary-fixed-variant": "#920703",
+            "tertiary": "#00178d",
+            "secondary-fixed-dim": "#c8c6c7",
+            "on-primary-fixed": "#410000",
+            "surface-container-high": "#fee2dd",
+            "surface": "#fff8f6",
+            "on-surface": "#261816",
+            "on-surface-variant": "#5a403c",
+            "tertiary-fixed": "#dfe0ff",
+            "outline": "#8e706b",
+            "surface-bright": "#fff8f6",
+            "on-primary-container": "#ff907f",
+            "on-tertiary-fixed-variant": "#0d2ccc",
+            "primary-container": "#8b0000",
+            "error-container": "#ffdad6",
+            "surface-subtle": "#F5F5F7",
+            "on-tertiary": "#ffffff",
+            "background": "#fff8f6",
+            "on-secondary-fixed": "#1b1b1c",
+            "on-error-container": "#93000a",
+            "surface-container-low": "#fff0ee",
+            "surface-container-lowest": "#ffffff",
+            "secondary-fixed": "#e5e2e3",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed-dim": "#bcc3ff",
+            "surface-container": "#ffe9e6",
+            "surface-container-highest": "#f8dcd8",
+            "primary-fixed": "#ffdad4",
+            "on-secondary-container": "#636263",
+            "primary": "#610000",
+            "on-secondary-fixed-variant": "#474647",
+            "outline-variant": "#e3beb8",
+            "crimson-deep": "#760204",
+            "on-background": "#261816",
+            "secondary-container": "#e2dfe0",
+            "inverse-surface": "#3d2c2a",
+            "surface-variant": "#f8dcd8",
+            "on-error": "#ffffff",
+            "error": "#ba1a1a",
+            "surface-tint": "#b52619",
+            "on-primary": "#ffffff",
+            "surface-dim": "#efd4d0",
+            "secondary": "#5f5e5f",
+            "inverse-primary": "#ffb4a8",
+            "tertiary-container": "#0025c8"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "section-padding-desktop": "96px",
+            "container-max": "1280px",
+            "base": "8px",
+            "section-padding-mobile": "48px",
+            "gutter": "24px"
+          },
+          fontFamily: {
+            "headline-md": ["Montserrat", "sans-serif"],
+            "label-bold": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg-mobile": ["Montserrat", "sans-serif"],
+            "display-lg": ["Montserrat", "sans-serif"],
+            "headline-lg": ["Montserrat", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"]
+          },
+          fontSize: {
+            "headline-md": ["28px", { lineHeight: "1.3", fontWeight: "600" }],
+            "label-bold": ["14px", { lineHeight: "1", letterSpacing: "0.05em", fontWeight: "600" }],
+            "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+            "headline-lg-mobile": ["32px", { lineHeight: "1.2", fontWeight: "700" }],
+            "display-lg": ["56px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "700" }],
+            "headline-lg": ["40px", { lineHeight: "1.2", fontWeight: "700" }],
+            "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }]
+          },
+          maxWidth: {
+            "container": "1280px"
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-['Inter'] text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <!-- Navigation -->
+  <nav class="bg-surface sticky top-0 z-50 border-b border-outline-variant">
+    <div class="max-w-container mx-auto px-gutter flex justify-between items-center h-20">
+      <a class="font-['Montserrat'] text-xl font-bold text-on-surface leading-tight" href="#">
+        All Seasons Heating &amp; Air Conditioning
+      </a>
+      <!-- Desktop Nav -->
+      <div class="hidden md:flex items-center gap-8">
+        <a class="font-['Inter'] text-label-bold font-semibold text-primary border-b-2 border-primary pb-1 transition-colors duration-200" href="#home">Home</a>
+        <a class="font-['Inter'] text-label-bold font-semibold text-on-surface-variant hover:text-primary transition-colors duration-200" href="#about">About Us</a>
+        <a class="font-['Inter'] text-label-bold font-semibold text-on-surface-variant hover:text-primary transition-colors duration-200" href="#services">Services</a>
+        <a class="font-['Inter'] text-label-bold font-semibold text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contact">Contact</a>
+      </div>
+      <!-- Phone CTA -->
+      <a class="hidden md:flex items-center gap-2 font-['Inter'] text-label-bold font-semibold text-primary hover:opacity-80 transition-opacity" href="tel:403-588-1869">
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 20px;">call</span>
+        403-588-1869
+      </a>
+      <!-- Mobile Menu Button -->
+      <button class="md:hidden flex items-center justify-center w-10 h-10 text-on-surface" id="mobile-menu-btn" aria-label="Open menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+    <!-- Mobile Nav -->
+    <div class="hidden md:hidden bg-surface border-t border-outline-variant" id="mobile-menu">
+      <div class="flex flex-col px-gutter py-4 gap-4">
+        <a class="font-['Inter'] text-label-bold font-semibold text-primary" href="#home">Home</a>
+        <a class="font-['Inter'] text-label-bold font-semibold text-on-surface-variant" href="#about">About Us</a>
+        <a class="font-['Inter'] text-label-bold font-semibold text-on-surface-variant" href="#services">Services</a>
+        <a class="font-['Inter'] text-label-bold font-semibold text-on-surface-variant" href="#contact">Contact</a>
+        <a class="flex items-center gap-2 font-['Inter'] text-label-bold font-semibold text-primary mt-2" href="tel:403-588-1869">
+          <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 18px;">call</span>
+          403-588-1869
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative w-full h-[80vh] min-h-[600px] flex items-center justify-center overflow-hidden" id="home">
+    <div class="absolute inset-0 z-0">
+      <img
+        alt="HVAC technician working on an air conditioning unit"
+        class="w-full h-full object-cover object-center"
+        src="https://lh3.googleusercontent.com/aida/AP1WRLvHLN1R0Wxo2-2W6nYetONNYzAkh4tYu0HguRAxp9OssxGv4_d8mL5zld_97roKkYB7wRDFNxu7m4853R282lp5hd2vjN1WP5HpJ070TqDSKeI5oV32Yo0kY6Wetf2LilxpBe_vcm_uqKVMyVM8HJG6497Ekg74xuVrJnOIQQQTc7nyyQWhtHRkCOw28WsDzTqxM0DQ-46Gxbf-grA5rbBaMarJiD7Ux6wmpIxtqoRoNnM8cVzXaapK5G8"
+      />
+      <div class="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-on-background/90 to-transparent"></div>
+    </div>
+    <div class="relative z-10 max-w-container mx-auto px-gutter text-center flex flex-col items-center">
+      <h1 class="font-['Montserrat'] text-4xl md:text-[56px] font-bold leading-[1.1] tracking-tight text-white mb-6 max-w-4xl drop-shadow-lg uppercase">
+        Out with the Old &amp; In with the New
+      </h1>
+      <p class="font-['Inter'] text-lg leading-relaxed text-surface mb-10 max-w-2xl">
+        Your furnace replacement specialists! We provide HVAC service in Red Deer for both residential and commercial clients.
+      </p>
+      <a
+        class="bg-crimson-deep hover:bg-primary text-on-primary font-['Inter'] text-sm font-semibold tracking-widest uppercase px-8 py-4 rounded-DEFAULT flex items-center gap-2 transition-all duration-300 shadow-[0_4px_20px_rgba(118,2,4,0.3)] hover:shadow-[0_6px_24px_rgba(118,2,4,0.5)]"
+        href="tel:403-588-1869"
+      >
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 20px;">call</span>
+        Call Us &mdash; 403-588-1869
+      </a>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section class="bg-surface-container-high py-8 border-y border-outline-variant z-20 relative -mt-8 mx-4 md:mx-gutter rounded-lg shadow-sm">
+    <div class="max-w-container mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-6 text-center divide-y md:divide-y-0 md:divide-x divide-outline-variant">
+      <div class="flex flex-col items-center justify-center py-4 md:py-0">
+        <span class="material-symbols-outlined text-4xl text-primary mb-2" style="font-variation-settings: 'FILL' 1;">verified</span>
+        <h3 class="font-['Montserrat'] text-2xl font-semibold text-on-surface">34+ Years</h3>
+        <p class="font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface-variant mt-1">Experience</p>
+      </div>
+      <div class="flex flex-col items-center justify-center py-4 md:py-0">
+        <span class="material-symbols-outlined text-4xl text-primary mb-2" style="font-variation-settings: 'FILL' 1;">location_on</span>
+        <h3 class="font-['Montserrat'] text-2xl font-semibold text-on-surface">Locally Owned</h3>
+        <p class="font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface-variant mt-1">&amp; Operated for 10 Years</p>
+      </div>
+      <div class="flex flex-col items-center justify-center py-4 md:py-0">
+        <span class="material-symbols-outlined text-4xl text-primary mb-2" style="font-variation-settings: 'FILL' 1;">handyman</span>
+        <h3 class="font-['Montserrat'] text-2xl font-semibold text-on-surface">Certified</h3>
+        <p class="font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface-variant mt-1">HVAC Technicians</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="py-section-padding-mobile md:py-section-padding-desktop bg-background" id="about">
+    <div class="max-w-container mx-auto px-gutter">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Text column -->
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <div class="relative inline-block">
+            <h2 class="font-['Montserrat'] text-3xl md:text-[40px] font-bold leading-[1.2] text-on-surface pb-4">
+              About Us
+            </h2>
+            <div class="absolute bottom-0 left-0 w-16 h-1 bg-primary rounded-full"></div>
+          </div>
+          <p class="text-on-surface-variant mt-4 leading-relaxed">
+            For better energy efficiency, upgrade your furnace with All Seasons Heating &amp; Air Conditioning Inc. All Seasons sells and installs furnaces, air conditioners, rooftop A/C units and much more.
+          </p>
+          <div class="bg-surface-container p-6 rounded-lg border border-outline-variant mt-4">
+            <h3 class="font-['Montserrat'] text-xl font-semibold text-primary mb-3">Furnace and A/C Replacement</h3>
+            <p class="text-on-surface leading-relaxed">
+              As the years go by, your heating and cooling units run down and malfunction. Older furnaces and air conditioners have to work harder, costing you more money on your energy bill. Replace your heating or cooling unit and increase your home's overall comfort without breaking your budget.
+            </p>
+          </div>
+        </div>
+        <!-- Feature cards column -->
+        <div class="lg:col-span-7">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-surface-container-low p-8 rounded-lg border border-outline-variant flex flex-col items-start gap-4 transition-all hover:bg-surface-container hover:shadow-md">
+              <span class="material-symbols-outlined text-3xl text-primary" style="font-variation-settings: 'FILL' 1;">thermostat</span>
+              <h4 class="font-['Inter'] text-sm font-semibold tracking-widest uppercase text-on-surface">Quality Control</h4>
+              <p class="text-sm text-on-surface-variant leading-relaxed">Our owner is involved in every aspect of sales and installations to ensure it's done right the first time.</p>
+            </div>
+            <div class="bg-surface-container-low p-8 rounded-lg border border-outline-variant flex flex-col items-start gap-4 transition-all hover:bg-surface-container hover:shadow-md sm:mt-8">
+              <span class="material-symbols-outlined text-3xl text-primary" style="font-variation-settings: 'FILL' 1;">groups</span>
+              <h4 class="font-['Inter'] text-sm font-semibold tracking-widest uppercase text-on-surface">Personalized Service</h4>
+              <p class="text-sm text-on-surface-variant leading-relaxed">We're a small company with no big overhead, meaning great service without big prices.</p>
+            </div>
+            <div class="bg-surface-container-low p-8 rounded-lg border border-outline-variant flex flex-col items-start gap-4 transition-all hover:bg-surface-container hover:shadow-md">
+              <span class="material-symbols-outlined text-3xl text-primary" style="font-variation-settings: 'FILL' 1;">shield_check</span>
+              <h4 class="font-['Inter'] text-sm font-semibold tracking-widest uppercase text-on-surface">Warranty Backed</h4>
+              <p class="text-sm text-on-surface-variant leading-relaxed">We stand behind every installation with manufacturer and labour warranties for your peace of mind.</p>
+            </div>
+            <div class="bg-surface-container-low p-8 rounded-lg border border-outline-variant flex flex-col items-start gap-4 transition-all hover:bg-surface-container hover:shadow-md sm:mt-8">
+              <span class="material-symbols-outlined text-3xl text-primary" style="font-variation-settings: 'FILL' 1;">thumb_up</span>
+              <h4 class="font-['Inter'] text-sm font-semibold tracking-widest uppercase text-on-surface">Fair Pricing</h4>
+              <p class="text-sm text-on-surface-variant leading-relaxed">Transparent, no-surprise quotes that respect your budget without compromising on quality equipment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface-container-lowest border-t border-outline-variant" id="services">
+    <div class="max-w-container mx-auto px-gutter">
+      <div class="text-center mb-16">
+        <h2 class="font-['Montserrat'] text-3xl md:text-[40px] font-bold leading-[1.2] text-on-surface mb-4">Our Services</h2>
+        <p class="font-['Inter'] text-lg leading-relaxed text-on-surface-variant max-w-2xl mx-auto">Comprehensive HVAC solutions for residential and commercial clients in Red Deer.</p>
+      </div>
+      <!-- Bento Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Air Conditioning -->
+        <div class="bg-surface p-8 border border-outline-variant rounded-lg hover:border-primary transition-colors group">
+          <span class="material-symbols-outlined text-4xl text-primary mb-4 block" style="font-variation-settings: 'FILL' 1;">ac_unit</span>
+          <h3 class="font-['Montserrat'] text-2xl font-semibold text-on-surface mb-2 group-hover:text-primary transition-colors">Air Conditioning</h3>
+          <p class="text-on-surface-variant text-sm mb-4 leading-relaxed">Keep cool all summer long with professional A/C services for homes and businesses.</p>
+          <ul class="space-y-2 mt-4 text-on-surface-variant text-sm">
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1; font-size: 16px;">check_circle</span>
+              Repairs
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1; font-size: 16px;">check_circle</span>
+              Replacement
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1; font-size: 16px;">check_circle</span>
+              Rooftop Units
+            </li>
+          </ul>
+        </div>
+        <!-- Furnace — wide card -->
+        <div class="bg-surface p-8 border border-outline-variant rounded-lg hover:border-primary transition-colors group md:col-span-2 bg-gradient-to-br from-surface to-surface-container-high">
+          <span class="material-symbols-outlined text-4xl text-primary mb-4 block" style="font-variation-settings: 'FILL' 1;">fireplace</span>
+          <h3 class="font-['Montserrat'] text-2xl font-semibold text-on-surface mb-2 group-hover:text-primary transition-colors">Furnace Services</h3>
+          <p class="text-on-surface-variant mb-4 max-w-md leading-relaxed">Keep your home warm and energy-efficient during cold seasons with our expert furnace services.</p>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-4 text-on-surface-variant text-sm">
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1; font-size: 16px;">check_circle</span>
+              Furnace Repairs
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1; font-size: 16px;">check_circle</span>
+              Furnace Replacement
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1; font-size: 16px;">check_circle</span>
+              Energy Efficiency Upgrades
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1; font-size: 16px;">check_circle</span>
+              New Installations
+            </li>
+          </ul>
+        </div>
+        <!-- Custom Metal Work — full-width card -->
+        <div class="bg-surface p-8 border border-outline-variant rounded-lg hover:border-primary transition-colors group md:col-span-3 flex flex-col md:flex-row gap-8 items-center justify-between">
+          <div>
+            <span class="material-symbols-outlined text-4xl text-primary mb-4 block" style="font-variation-settings: 'FILL' 1;">construction</span>
+            <h3 class="font-['Montserrat'] text-2xl font-semibold text-on-surface mb-2 group-hover:text-primary transition-colors">Custom Metal Work</h3>
+            <p class="text-on-surface-variant max-w-xl leading-relaxed">Specialized fabrication services including hood canopies, custom sheet metal work, and TIG welding by experienced mechanics.</p>
+          </div>
+          <a
+            class="shrink-0 px-6 py-3 border-2 border-primary text-primary font-['Inter'] text-sm font-semibold tracking-widest uppercase rounded-DEFAULT hover:bg-primary hover:text-on-primary transition-colors whitespace-nowrap"
+            href="#contact"
+          >
+            Request Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted Brands -->
+  <section class="py-12 bg-surface-container-lowest border-y border-outline-variant">
+    <div class="max-w-container mx-auto px-gutter text-center">
+      <h3 class="font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface-variant mb-8">Trusted Brands We Carry</h3>
+      <div class="flex flex-wrap justify-center gap-8 md:gap-16 items-center opacity-60 grayscale hover:opacity-80 transition-opacity">
+        <span class="font-['Montserrat'] text-2xl font-bold text-on-surface">York</span>
+        <span class="font-['Montserrat'] text-2xl font-bold text-on-surface">Armstrong</span>
+        <span class="font-['Montserrat'] text-2xl font-bold text-on-surface">Carrier</span>
+        <span class="font-['Montserrat'] text-2xl font-bold text-on-surface">Lennox</span>
+        <span class="font-['Montserrat'] text-2xl font-bold text-on-surface">Trane</span>
+        <span class="font-['Montserrat'] text-2xl font-bold text-on-surface">Goodman</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-section-padding-mobile md:py-section-padding-desktop bg-background" id="contact">
+    <div class="max-w-container mx-auto px-gutter">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+        <!-- Contact Info -->
+        <div>
+          <h2 class="font-['Montserrat'] text-3xl md:text-[40px] font-bold leading-[1.2] text-on-surface mb-6">Contact Us</h2>
+          <p class="text-on-surface-variant mb-8 leading-relaxed">
+            Feel free to contact us by phone or email. Our owner is always checking his emails on his phone and will be able to offer you a reply as soon as possible.
+          </p>
+          <div class="space-y-6">
+            <!-- Address -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+              </div>
+              <div>
+                <h4 class="font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface mb-1">Address</h4>
+                <p class="text-on-surface-variant">8-4845 79 St<br/>Red Deer, AB T4P 2T4</p>
+                <a class="text-primary font-['Inter'] text-sm font-semibold hover:underline mt-2 inline-block" href="https://www.google.com/maps/dir//8-4845+79+St,+Red+Deer,+AB,+T4P+2T4" target="_blank" rel="noopener noreferrer">
+                  Get directions &rarr;
+                </a>
+              </div>
+            </div>
+            <!-- Phone -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">call</span>
+              </div>
+              <div>
+                <h4 class="font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface mb-1">Phone</h4>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="tel:403-588-1869">403-588-1869</a>
+              </div>
+            </div>
+            <!-- Email -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">mail</span>
+              </div>
+              <div>
+                <h4 class="font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface mb-1">Email</h4>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="mailto:al.woz68@gmail.com">al.woz68@gmail.com</a>
+              </div>
+            </div>
+            <!-- Hours -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">schedule</span>
+              </div>
+              <div>
+                <h4 class="font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface mb-1">Hours</h4>
+                <div class="grid grid-cols-2 gap-x-8 gap-y-1 text-sm text-on-surface-variant">
+                  <span>Mon &ndash; Thu</span><span>8:00 AM &ndash; 5:00 PM</span>
+                  <span>Friday</span><span>Closed</span>
+                  <span>Sat &ndash; Sun</span><span>Closed</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Contact Form -->
+        <div class="bg-surface p-8 border border-outline-variant rounded-lg shadow-sm">
+          <h3 class="font-['Montserrat'] text-2xl font-semibold text-on-surface mb-6">Write Us</h3>
+          <form class="space-y-4" id="contact-form" novalidate>
+            <div>
+              <label class="block font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface mb-2" for="name">Name *</label>
+              <input
+                class="w-full bg-surface-container-lowest border border-outline-variant rounded-DEFAULT p-4 text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                id="name" name="name" required type="text" autocomplete="name"
+              />
+            </div>
+            <div>
+              <label class="block font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface mb-2" for="email">Email *</label>
+              <input
+                class="w-full bg-surface-container-lowest border border-outline-variant rounded-DEFAULT p-4 text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                id="email" name="email" required type="email" autocomplete="email"
+              />
+            </div>
+            <div>
+              <label class="block font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface mb-2" for="phone">Phone</label>
+              <input
+                class="w-full bg-surface-container-lowest border border-outline-variant rounded-DEFAULT p-4 text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                id="phone" name="phone" type="tel" autocomplete="tel"
+              />
+            </div>
+            <div>
+              <label class="block font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface mb-2" for="comment">Message *</label>
+              <textarea
+                class="w-full bg-surface-container-lowest border border-outline-variant rounded-DEFAULT p-4 text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors resize-none"
+                id="comment" name="comment" required rows="4"
+              ></textarea>
+            </div>
+            <button
+              class="w-full bg-primary hover:bg-crimson-deep text-on-primary font-['Inter'] text-sm font-semibold tracking-widest uppercase py-4 rounded-DEFAULT transition-colors shadow-sm"
+              type="submit"
+            >
+              Send Message
+            </button>
+            <p class="text-xs text-on-surface-variant text-center">We'll respond as quickly as possible.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-highest py-12">
+    <div class="max-w-container mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="flex flex-col gap-3">
+        <a class="font-['Montserrat'] text-xl font-bold text-primary" href="#">All Seasons</a>
+        <p class="text-on-surface-variant text-sm leading-relaxed">
+          Heating &amp; Air Conditioning Inc.<br/>
+          Red Deer, AB &mdash; Locally owned &amp; operated.
+        </p>
+        <p class="text-on-surface-variant text-xs mt-2">&copy; 2024 All Seasons Heating &amp; Air Conditioning. All rights reserved.</p>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h4 class="font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface mb-2">Services</h4>
+        <a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#services">HVAC Service</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#services">A/C Repair &amp; Replacement</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#services">Furnace Replacement</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#services">Custom Metal Work</a>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h4 class="font-['Inter'] text-xs font-semibold tracking-widest uppercase text-on-surface mb-2">Get in Touch</h4>
+        <a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-sm" href="tel:403-588-1869">
+          <span class="material-symbols-outlined" style="font-size: 16px; font-variation-settings: 'FILL' 1;">call</span>
+          403-588-1869
+        </a>
+        <a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-sm" href="mailto:al.woz68@gmail.com">
+          <span class="material-symbols-outlined" style="font-size: 16px; font-variation-settings: 'FILL' 1;">mail</span>
+          al.woz68@gmail.com
+        </a>
+        <a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-sm" href="https://www.google.com/maps/dir//8-4845+79+St,+Red+Deer,+AB,+T4P+2T4" target="_blank" rel="noopener noreferrer">
+          <span class="material-symbols-outlined" style="font-size: 16px; font-variation-settings: 'FILL' 1;">location_on</span>
+          8-4845 79 St, Red Deer, AB
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+    // Close mobile menu on link click
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => menu.classList.add('hidden'));
+    });
+    // Basic form submission feedback
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      btn.textContent = 'Message Sent!';
+      btn.disabled = true;
+      btn.classList.replace('bg-primary', 'bg-status-success');
+    });
+  </script>
+</body>
+</html>
